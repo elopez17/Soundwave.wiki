@@ -22,7 +22,4 @@
 * `DELETE /api/songs/:id` - remove a song
 #### `comments`
 * `GET /api/songs/:song_id/comments` - returns comments of a song 
-* `GET /api/songs/:song_id/comments/:id` - returns a comment of a song 
 * `POST /api/songs/:song_id/comments` - create a comment
-* `PATCH /api/songs/:song_id/comments/:id` - edit a post
-* `DELETE /api/songs/:song_id/comments/:id` - remove a post
