@@ -1,1 +1,38 @@
-Database Schema
+# Database Schema
+---
+
+### `User`
+| column name    | data type | details
+|     ---        |   :---:   |   ---   |
+| `id`            | integer  | not null, primary key
+`username`        | string   | not null, indexed, unique
+`email`           | string   | not null, indexed, unique
+`password_digest` | string   | not null
+`session_token`   | string   | not null, indexed, unique
+`created_at`      | datetime | not null
+`updated_at`      | datetime | not null
+
+
+### `Comment`
+| column name | data type | details
+|---         |:---:     |--- |
+| `id`       | integer  | not null, primary key
+`body`       | text     | not null
+`user_id`    | integer  | not null, indexed, foreign key
+`song_id`    | integer  | not null, indexed, foreign key
+`song_timestamp`| integer | not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+
+### `Song`
+| column name   | data type | details
+|---            |:---:     |---|
+`id`            | integer  | not null, primary key
+`song_api_info` | string   | not null
+`image_url`     | string   | not null
+`user_id`       | string   | not null, foreign  key
+`genre`         | string   | not null
+`name`          | string   | not null
+`created_at`    | datetime | not null
+`updated_at`    | datetime | not null
