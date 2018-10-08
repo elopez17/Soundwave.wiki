@@ -7,16 +7,32 @@
       17: {
         id: 17,
         username: "jose",
-        authoredCommentIds: [],
+        email: "jose1958@gmail.com",
+        authoredCommentIds: [1],
         followerIds: [],
         followeeIds: [],
-        authoredSongIds: [],
+        authoredSongIds: [3],
         img_url: "",
       }
     },
     comments: {
+      1: {
+        id: 1,
+        body: "my new song!"
+        authorId: 17,
+        songId: 3,
+        song_timestamp: 60
+      }
     },
     songs: {
+      3: {
+        id: 3,
+        name: "tomorrow",
+        genre: "jazz",
+        authorId: 17,
+        img_url: "",
+        api_info: ""
+      }
     }
   },
   ui: {
