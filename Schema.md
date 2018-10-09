@@ -1,7 +1,7 @@
 # Database Schema
 ---
 
-### `User`
+### `Users`
 | column name    | data type | details
 |     ---        |   :---:   |   ---   |
 | `id`            | integer  | not null, primary key
@@ -13,7 +13,7 @@
 `updated_at`      | datetime | not null
 
 
-### `Comment`
+### `Comments`
 | column name | data type | details
 |---         |:---:     |--- |
 | `id`       | integer  | not null, primary key
@@ -25,7 +25,7 @@
 `updated_at` | datetime | not null
 
 
-### `Song`
+### `Songs`
 | column name   | data type | details
 |---            |:---:     |---|
 `id`            | integer  | not null, primary key
