@@ -33,8 +33,7 @@
 | column name   | data type | details
 |---            |:---:     |---|
 `id`            | integer  | not null, primary key
-`song_api_info` | string   | not null
-`user_id`       | string   | not null, foreign  key
+`user_id`       | integer  | not null, foreign  key
 `genre`         | string   | not null
 `name`          | string   | not null
 `created_at`    | datetime | not null
