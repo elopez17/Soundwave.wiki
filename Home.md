@@ -1,6 +1,6 @@
 Welcome to the Soundwave wiki!
 
-# Soundwave Porposal
+# Soundwave Proposal
 ---
 [Soundwave Heroku]()
 
