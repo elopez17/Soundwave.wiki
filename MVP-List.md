@@ -15,6 +15,7 @@ Soundwave is a streaming music app with a social network. Users can: follow othe
    * Users can see a visual progress bar of currently playing song
 ### 5. Comments (2 days)
    * Logged in users can comment on published songs
+   * Logged in users can delete their own comments
    * Users can view comments on published songs
    * Comments are displayed during the song and at the time of the song that it was commented.
 ### 6. User pages (2 days)
