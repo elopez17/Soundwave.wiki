@@ -33,7 +33,7 @@
 | column name   | data type | details
 |---            |:---:     |---|
 `id`            | integer  | not null, primary key
-`user_id`       | integer  | not null, foreign  key
+`user_id`       | integer  | not null, indexed, foreign  key
 `genre`         | string   | not null
 `name`          | string   | not null
 `created_at`    | datetime | not null
