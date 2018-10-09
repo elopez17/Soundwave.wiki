@@ -34,7 +34,6 @@
 |---            |:---:     |---|
 `id`            | integer  | not null, primary key
 `song_api_info` | string   | not null
-`image_url`     | string   | not null
 `user_id`       | string   | not null, foreign  key
 `genre`         | string   | not null
 `name`          | string   | not null
