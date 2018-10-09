@@ -11,16 +11,26 @@ Soundwave is a streaming music app with a social network. Users can: follow othe
    * Logged in users can publish songs
    * Logged in users can edit/delete their own published songs
    * Users can stream published songs
+   * Adequate styling
+   * Smooth, bug-free navigation
+   * Adequate and appropriate seeds to demonstrate feature
 ### 4. Progress bar (1.5 days)
    * Users can see a visual progress bar of currently playing song
+   * Adequate styling
 ### 5. Comments (2 days)
    * Logged in users can comment on published songs
    * Logged in users can delete their own comments
    * Users can view comments on published songs
    * Comments are displayed during the song and at the time of the song that it was commented.
+   * Adequate styling
+   * Smooth, bug-free navigation
+   * Adequate and appropriate seeds to demonstrate feature
 ### 6. User pages (2 days)
    * Users have a profile
    * Users can search for other users
    * Users can view other users' profile
    * Users can follow other users
+   * Adequate styling
+   * Smooth, bug-free navigation
+   * Adequate and appropriate seeds to demonstrate feature
 ### 7. Production README (0.5 days)
