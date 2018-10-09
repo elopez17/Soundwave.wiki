@@ -12,7 +12,7 @@
         followerIds: [],
         followeeIds: [],
         authoredSongIds: [3],
-        img_url: "",
+        imgUrl: "",
       }
     },
     comments: {
@@ -21,7 +21,7 @@
         body: "my new song!"
         authorId: 17,
         songId: 3,
-        song_timestamp: 60
+        songTimestamp: 60
       }
     },
     songs: {
@@ -30,8 +30,8 @@
         name: "tomorrow",
         genre: "jazz",
         authorId: 17,
-        img_url: "",
-        api_info: ""
+        imgUrl: "",
+        apiInfo: ""
       }
     }
   },
