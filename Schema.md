@@ -11,6 +11,8 @@
 `session_token`   | string   | not null, indexed, unique
 `created_at`      | datetime | not null
 `updated_at`      | datetime | not null
+* a user has many songs
+* a user has many comments
 
 
 ### `Comments`
@@ -23,6 +25,8 @@
 `song_timestamp`| integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
+* a comment belongs to a user (`user_id`)
+* a comment belongs to a song (`song_id`)
 
 
 ### `Songs`
@@ -36,3 +40,5 @@
 `name`          | string   | not null
 `created_at`    | datetime | not null
 `updated_at`    | datetime | not null
+* a song belongs to a user (`user_id`)
+* a song has many comments
