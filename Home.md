@@ -2,7 +2,7 @@ Welcome to the Soundwave wiki!
 
 # Soundwave Proposal
 ---
-[Soundwave Heroku]()
+[Soundwave Heroku](https://soundwave-app.herokuapp.com/?#/)
 
 * [MVP List](MVP-List)
 * [Database Schema](Schema)
