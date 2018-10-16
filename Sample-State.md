@@ -12,7 +12,6 @@
         followerIds: [],
         followeeIds: [],
         authoredSongIds: [3],
-        imgUrl: "",
       }
     },
     comments: {
